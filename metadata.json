@@ -1,0 +1,6 @@
+{
+  "name": "ZA-SA E-COMMERCE",
+  "description": "ZA-SA E-COMMERCE — Multi-seller marketplace for Grocery, Fashion, Electronics, Home & Kitchen, and Beauty. Owner: Zabiullah Alam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
